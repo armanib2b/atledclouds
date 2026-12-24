@@ -257,6 +257,13 @@ h3{font-weight:800}
 .irl-bar .btn{--bg:var(--red);--fg:#fff;box-shadow:0 10px 30px -8px rgba(255,59,71,.7);white-space:nowrap}
 @media (max-width:1180px){.irl-bar{grid-template-columns:1fr}.irl-bar .btn{width:100%}}
 @media (max-width:520px){.irl-tiers{grid-template-columns:1fr}.irl-t{display:flex;align-items:center;gap:14px}.irl-t span{margin-top:0}}
+.btn-pay{--bg:rgba(255,255,255,.95);--fg:#07070c}
+.btn-pay:hover{--bg:#fff}
+.lv .btn+.btn{margin-top:8px}
+a.irl-t{display:block;transition:transform .2s,border-color .2s,box-shadow .2s}
+a.irl-t:hover{transform:translateY(-3px);border-color:var(--red);box-shadow:0 14px 34px -16px rgba(255,59,71,.8)}
+.irl-t em{display:block;margin-top:8px;font:800 12px var(--body);font-style:normal;color:var(--red);letter-spacing:.02em}
+.pay-note{margin-top:10px;font:600 12.5px var(--body);color:var(--mute);text-align:center}
 .more-bar{display:flex;align-items:center;gap:18px 24px;flex-wrap:wrap;margin-top:22px;padding:18px 20px;border-radius:var(--r2);background:rgba(17,17,26,.86);border:1px dashed rgba(255,255,255,.22);backdrop-filter:blur(12px)}
 .mb-l b{display:block;font:900 24px var(--disp);font-stretch:112%;color:var(--yellow)}
 .mb-l span{color:var(--mute);font-size:14.5px}
@@ -765,6 +772,7 @@ footer{border-top:1px solid var(--line);background:rgba(7,7,12,.92);padding:48px
         <p>Your stream's up but something's off. Scenes, audio, alerts, quality and glitches fixed.</p>
         <ul><li>OBS / Streamlabs tune-up</li><li>Audio + camera dialed in</li><li>In person or virtual</li></ul>
         <button class="btn btn-ghost" data-quiz="stream">Fix my stream</button>
+        <a class="btn btn-pay" href="https://buy.stripe.com/28EcN5cPp95f9vy9r8bV602" target="_blank" rel="noopener" data-pay="obs_help">💳 Pay $250 now</a>
       </article>
       <article class="lv rv d1" style="--c:var(--twitch)">
         <div class="lv-top"><span class="lv-n">LV 2</span><span class="lv-ic">🔴</span></div>
@@ -773,6 +781,7 @@ footer{border-top:1px solid var(--line);background:rgba(7,7,12,.92);padding:48px
         <p>Streaming help on all platforms. Go from zero to live with your software, capture and Stream Deck set up the right way.</p>
         <ul><li>Twitch · Kick · YouTube · TikTok · FB</li><li>Overlays, alerts, multistream</li><li>Elgato + Stream Deck</li></ul>
         <button class="btn btn-twitch" data-quiz="stream">Get me live</button>
+        <a class="btn btn-pay" href="https://buy.stripe.com/6oU14neXx4OZ236gTAbV60h" target="_blank" rel="noopener" data-pay="streaming_setup">💳 Pay online</a>
       </article>
       <article class="lv lv-hot rv d2" style="--c:var(--kick)">
         <span class="lv-flag">The full experience</span>
@@ -782,6 +791,7 @@ footer{border-top:1px solid var(--line);background:rgba(7,7,12,.92);padding:48px
         <p>The whole room. Table, chair and all. Built, wired, lit and streaming before we leave.</p>
         <ul><li>Desk, chair, monitors placed</li><li>PC + streaming fully set up</li><li>Shop the gear together</li></ul>
         <button class="btn btn-kick btn-shine" data-quiz="setup">Build my room</button>
+        <a class="btn btn-pay" href="https://buy.stripe.com/7sY4gz02D95f4be8n4bV601" target="_blank" rel="noopener" data-pay="full_setup">💳 Pay $1,500 now</a>
       </article>
       <article class="lv rv d3" style="--c:var(--yellow)">
         <div class="lv-top"><span class="lv-n">BOSS</span><span class="lv-ic">👑</span></div>
@@ -790,14 +800,15 @@ footer{border-top:1px solid var(--line);background:rgba(7,7,12,.92);padding:48px
         <p>LED cloud ceilings, studios, podcast rooms, IRL rigs, creator houses. If it's bigger than a room, start here.</p>
         <ul><li>LED clouds · priced by ceiling</li><li>Studios + podcast sets</li><li>Clips &amp; editing add-ons</li></ul>
         <a class="btn btn-ghost" href="tel:+14049107988" data-call>Call to build it out</a>
+        <a class="btn btn-pay" href="https://buy.stripe.com/7sY3cv16HbdncHKfPwbV60i" target="_blank" rel="noopener" data-pay="custom_job">💳 Pay your quote</a>
       </article>
     </div>
     <div class="irl-bar rv">
       <div class="irl-l"><span class="lv-n">IRL</span><h3>🎒 IRL streaming</h3><span>LiveU backpack: strong data, long battery, go live from anywhere.</span></div>
       <div class="irl-tiers">
-        <div class="irl-t"><b>$100<small>/hr</small></b><span>Rent the backpack</span></div>
-        <div class="irl-t"><b>$150</b><span>Backpack + we hold the camera</span></div>
-        <div class="irl-t"><b>$175</b><span>We bring all our own gear</span></div>
+        <a class="irl-t" href="https://buy.stripe.com/bJe6oH5mX6X7ePS7j0bV60g" target="_blank" rel="noopener" data-pay="irl_backpack"><b>$100<small>/hr</small></b><span>Rent the backpack</span><em>💳 Pay now →</em></a>
+        <a class="irl-t" href="https://buy.stripe.com/cNi5kDeXx95fgY0fPwbV603" target="_blank" rel="noopener" data-pay="irl_camera"><b>$150</b><span>Backpack + we hold the camera</span><em>💳 Pay now →</em></a>
+        <a class="irl-t" href="https://buy.stripe.com/00w9ATdTt3KV5fi1YGbV604" target="_blank" rel="noopener" data-pay="irl_gear"><b>$175</b><span>We bring all our own gear</span><em>💳 Pay now →</em></a>
       </div>
       <button class="btn" data-quiz="irl">Book IRL</button>
     </div>
@@ -929,6 +940,8 @@ footer{border-top:1px solid var(--line);background:rgba(7,7,12,.92);padding:48px
       <div class="ticks" id="cT"></div>
       <div class="packs" id="cPacks"></div>
       <button class="btn btn-kick btn-lg btn-shine" style="width:100%" id="cGo">Order 20 clips · $75</button>
+      <a class="btn btn-pay btn-lg" style="width:100%;margin-top:10px" id="cPay" href="https://buy.stripe.com/3cI9ATdTtdlvePS8n4bV607" target="_blank" rel="noopener" data-pay="clips_20">💳 Pay $75 now</a>
+      <p class="pay-note">Secure checkout by Stripe · send us your VODs after you pay</p>
       <p class="note" style="text-align:center">Text or call to lock in your pack.</p>
     </div>
   </div>
@@ -1022,6 +1035,7 @@ footer{border-top:1px solid var(--line);background:rgba(7,7,12,.92);padding:48px
       <a class="btn btn-twitch btn-lg" href="sms:+14049107988?&body=Hey%20ATL%20LED%20Clouds%2C%20I%20saw%20your%20website%20and%20I%20want%20my%20setup%20done." data-text>Text us</a>
       <button class="btn btn-ghost btn-lg" data-quiz>Get my setup</button>
       <a class="btn btn-ghost btn-lg" href="https://book.housecallpro.com/book/Atledclouds/b29cbec80cc848f0b7b613f8bde4354e?v2=true" target="_blank" rel="noopener" data-book>Book online</a>
+      <a class="btn btn-pay btn-lg" href="#levels">💳 Pay online</a>
     </div>
     <p class="fine rv d3">Atlanta, GA · mobile in metro Atlanta · virtual setups in any state</p>
   </div>
@@ -1114,6 +1128,7 @@ footer{border-top:1px solid var(--line);background:rgba(7,7,12,.92);padding:48px
       <div class="sum" id="qzSum"></div>
       <div class="done-btns">
         <a class="btn btn-kick btn-lg btn-shine" id="qzSms" href="#" data-text>💬 Text my request</a>
+        <a class="btn btn-pay btn-lg" id="qzPay" href="#" target="_blank" rel="noopener" data-pay hidden>💳 Pay now</a>
         <a class="btn btn-twitch btn-lg" href="tel:+14049107988" data-call>📞 Call 404-910-7988 now</a>
         <a class="btn btn-ghost" href="https://book.housecallpro.com/book/Atledclouds/b29cbec80cc848f0b7b613f8bde4354e?v2=true" target="_blank" rel="noopener" data-book>🗓 Book online instead</a>
       </div>
@@ -1155,8 +1170,15 @@ footer{border-top:1px solid var(--line);background:rgba(7,7,12,.92);padding:48px
 const CFG={
   tel:'+14049107988', phone:'404-910-7988',
   book:'https://book.housecallpro.com/book/Atledclouds/b29cbec80cc848f0b7b613f8bde4354e?v2=true',
-  leadWebhook:'' /* optional: paste a form endpoint (Formspree, Zapier, etc.) to also save every lead */
+  leadWebhook:'', /* optional: paste a form endpoint (Formspree, Zapier, etc.) to also save every lead */
+  /* Stripe payment links (ATL LED Clouds Stripe account). Source of truth: stripe-links.json */
+  pay:{"full_setup":"https://buy.stripe.com/7sY4gz02D95f4be8n4bV601","obs_help":"https://buy.stripe.com/28EcN5cPp95f9vy9r8bV602","irl_camera":"https://buy.stripe.com/cNi5kDeXx95fgY0fPwbV603","irl_gear":"https://buy.stripe.com/00w9ATdTt3KV5fi1YGbV604","clips_5":"https://buy.stripe.com/3cIbJ1eXxbdn0Z2eLsbV605","clips_10":"https://buy.stripe.com/eVqeVd6r1a9j4be6eWbV606","clips_20":"https://buy.stripe.com/3cI9ATdTtdlvePS8n4bV607","clips_30":"https://buy.stripe.com/5kQ5kD4iT5T36jmbzgbV608","clips_40":"https://buy.stripe.com/aFaaEXeXx4OZgY046ObV609","clips_50":"https://buy.stripe.com/5kQcN56r13KVazC9r8bV60a","clips_60":"https://buy.stripe.com/4gM28r9Dd2GR7nq9r8bV60b","clips_70":"https://buy.stripe.com/3cI28r9Dd3KVfTW6eWbV60c","clips_80":"https://buy.stripe.com/00w28rcPp0yJbDG0UCbV60d","clips_90":"https://buy.stripe.com/9B614ncPp0yJ8ru9r8bV60e","clips_100":"https://buy.stripe.com/bJe00j16Hchr4bebzgbV60f","irl_backpack":"https://buy.stripe.com/bJe6oH5mX6X7ePS7j0bV60g","streaming_setup":"https://buy.stripe.com/6oU14neXx4OZ236gTAbV60h","custom_job":"https://buy.stripe.com/7sY3cv16HbdncHKfPwbV60i"}
 };
+const PAYLBL={full_setup:'💳 Pay $1,500 now',obs_help:'💳 Pay $250 now',streaming_setup:'💳 Pay for my streaming setup',irl_backpack:'💳 Pay for the IRL backpack',custom_job:'💳 Pay my quote online'};
+function payFor(svcs,clipPack){const m=String(clipPack||'').match(/^(\d+) clips/);if(svcs.includes('clips')&&m&&CFG.pay['clips_'+m[1]])return 'clips_'+m[1];
+  const map={setup:'full_setup',stream:'streaming_setup',irl:'irl_backpack',elgato:'obs_help',virtual:'obs_help'};for(const s of svcs)if(map[s])return map[s];
+  return svcs.some(s=>s!=='clips')?'custom_job':''}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-pay]');if(a&&typeof xp==='function'){try{xp(25,'pay-'+(a.dataset.pay||''))}catch(_){}}});
 const V=id=>`assets/v/${id}.mp4`, P=id=>`assets/p/${id}.jpg`, I=id=>`assets/img/${id}.jpg`;
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1404,6 +1426,7 @@ $('#qzSubmit').onclick=()=>{
   const lead={name,phone:fmt,services:svcs,platforms:plats,where,when,handle:ig,notes:note,clipPack:sel.clipPack||'',at:new Date().toISOString(),page:location.href};
   try{localStorage.setItem('atl_lead',JSON.stringify(lead))}catch(e){}
   if(CFG.leadWebhook){fetch(CFG.leadWebhook,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(lead)}).catch(()=>{})}
+  {const pk=payFor([...sel.svc],sel.clipPack),b=$('#qzPay');if(pk){b.href=CFG.pay[pk];b.dataset.pay=pk;b.textContent=PAYLBL[pk]||'💳 Pay now';b.hidden=false}else b.hidden=true}
   go(5);xp(40,'lead');achieve('🏆','Loadout locked in','Max XP. Now send it to us');
 };
 
@@ -1413,7 +1436,7 @@ $('#qzSubmit').onclick=()=>{
   $('#cT').innerHTML=CLIPS.map(([n],k)=>`<button data-k="${k}">${n}</button>`).join('');
   $('#cPacks').innerHTML=[[0,'Starter'],[2,'Grow'],[5,'Pro'],[10,'Max']].map(([k,l])=>`<button data-k="${k}">${l}<small>${CLIPS[k][0]} · $${CLIPS[k][1]}</small></button>`).join('');
   function set(k){k=+k;r.value=k;const [n,p]=CLIPS[k];$('#cN').textContent=n;$('#cP').textContent='$'+p;$('#cPer').textContent='$'+(p/n).toFixed(2)+' / clip';r.style.setProperty('--fill',(k/10*100)+'%');
-    $('#cGo').textContent=`Order ${n} clips · $${p}`;$('#cGo').dataset.quiz=`clips:${n} clips for $${p}`;
+    $('#cGo').textContent=`Order ${n} clips · $${p}`;$('#cGo').dataset.quiz=`clips:${n} clips for $${p}`;const pk='clips_'+n;if(CFG.pay[pk]){$('#cPay').href=CFG.pay[pk];$('#cPay').dataset.pay=pk;$('#cPay').textContent=`💳 Pay $${p} now`}
     $$('#cT button').forEach(b=>b.classList.toggle('on',+b.dataset.k===k));$$('#cPacks button').forEach(b=>b.classList.toggle('on',+b.dataset.k===k))}
   r.addEventListener('input',()=>{set(r.value);xp(2,'clip-'+r.value)});
   $('#cT').addEventListener('click',e=>{const b=e.target.closest('button');if(b)set(b.dataset.k)});
